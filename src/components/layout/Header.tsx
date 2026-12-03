@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Header() {
   return (
@@ -7,7 +8,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
 
         {/* Logo Area */}
-        <a href="/" className="flex items-center h-full py-2">
+        <Link href="/" className="flex items-center h-full py-2">
           <Image
             src="/logo-transparent.png"
             alt="Olive Yard by Marinos Logo"
@@ -16,7 +17,7 @@ export default function Header() {
             className="object-contain h-full w-auto"
             priority={true}
           />
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex gap-8 font-sans text-sm font-medium tracking-wide uppercase text-earth-900">

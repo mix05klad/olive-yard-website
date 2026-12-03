@@ -32,7 +32,7 @@ export default function OurStory() {
             
             <div className="font-sans text-earth-900/80 space-y-6 text-lg font-light leading-relaxed">
               <p>
-                For over two decades, the Olive Yard has been more than just a shop; it is a reflection of our family's deep connection to the Zakynthian land. We believe in preserving the authentic flavors and crafts of our island.
+                For over two decades, the Olive Yard has been more than just a shop; it is a reflection of our family&apos;s deep connection to the Zakynthian land. We believe in preserving the authentic flavors and crafts of our island.
               </p>
               <p>
                 From cultivating our own olive groves to harvest our golden honey, most of our offerings are carefully produced by our family. We also proudly support local artisans, bringing you the finest handmade olive wood creations, traditional ceramics, and local wines.

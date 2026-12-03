@@ -17,7 +17,7 @@ export default function FeaturedProducts() {
         <div className="text-center mb-16 space-y-4">
           <h2 className="font-serif text-4xl md:text-5xl text-olive-700">Flavors of Zakynthos</h2>
           <p className="font-sans text-earth-900/80 max-w-2xl mx-auto text-lg leading-relaxed">
-            Discover our carefully curated selection of local products, crafted with love and respect for our island's traditions.
+            Discover our carefully curated selection of local products, crafted with love and respect for our island&apos;s traditions.
           </p>
         </div>
 
