@@ -1,6 +1,11 @@
 import React from "react";
+import Link from "next/link";
+import { getTranslations } from "next-intl/server";
+import { localizedHref, type Locale } from "@/i18n/routing";
 
-export default function OurStory() {
+export default async function OurStory({ locale }: { locale: Locale }) {
+  const t = await getTranslations({ locale, namespace: "story" });
+
   return (
     <section id="story" className="py-24 bg-olive-100/30">
       <div className="max-w-7xl mx-auto px-6">
@@ -15,7 +20,7 @@ export default function OurStory() {
             {/* Διακοσμητικό Badge */}
             <div className="absolute top-6 left-6 bg-ivory/90 backdrop-blur-sm p-4 rounded-lg shadow-md border border-olive-100 text-center">
               <span className="block font-serif text-3xl text-olive-700">1998</span>
-              <span className="block font-sans text-[10px] uppercase tracking-widest text-earth-900 font-bold">Established</span>
+              <span className="block font-sans text-[10px] uppercase tracking-widest text-earth-900 font-bold">{t("established")}</span>
             </div>
           </div>
 
@@ -23,29 +28,29 @@ export default function OurStory() {
           <div className="space-y-8">
             <div className="space-y-4">
               <span className="inline-block font-sans text-xs uppercase tracking-[0.2em] text-honey-500 font-bold">
-                A Family Tradition
+                {t("eyebrow")}
               </span>
               <h2 className="font-serif text-4xl md:text-5xl text-olive-700 leading-tight">
-                Rooted in the Heart <br /> of Exo Chora
+                {t("headlineFirst")} <br /> {t("headlineSecond")}
               </h2>
             </div>
             
             <div className="font-sans text-earth-900/80 space-y-6 text-lg font-light leading-relaxed">
               <p>
-                For over two decades, the Olive Yard has been more than just a shop; it is a reflection of our family&apos;s deep connection to the Zakynthian land. We believe in preserving the authentic flavors and crafts of our island.
+                {t("paragraphOne")}
               </p>
               <p>
-                From cultivating our own olive groves to harvest our golden honey, most of our offerings are carefully produced by our family. We also proudly support local artisans, bringing you the finest handmade olive wood creations, traditional ceramics, and local wines.
+                {t("paragraphTwo")}
               </p>
             </div>
 
             <div className="pt-4">
-              <a 
-                href="#contact" 
+              <Link
+                href={localizedHref(locale, "/#contact")}
                 className="inline-flex items-center gap-3 px-8 py-4 bg-transparent border border-olive-600 text-olive-700 font-sans text-sm font-bold tracking-wider uppercase rounded-md hover:bg-olive-600 hover:text-ivory transition-all duration-300"
               >
-                Visit Our Store
-              </a>
+                {t("visitStore")}
+              </Link>
             </div>
           </div>
 

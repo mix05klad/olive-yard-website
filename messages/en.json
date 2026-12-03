@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "title": "Olive Yard by Marinos | Authentic Zakynthian Products",
+    "description": "Discover authentic local products, traditional ceramics, and extra virgin olive oil from Zakynthos."
+  },
+  "header": {
+    "logoAlt": "Olive Yard by Marinos logo",
+    "navigationLabel": "Main navigation",
+    "home": "Home",
+    "story": "Our Story",
+    "products": "Products",
+    "contact": "Contact",
+    "languageLabel": "Choose language",
+    "switchToEnglish": "Switch language to English",
+    "switchToGreek": "Switch language to Greek",
+    "visitUs": "Visit Us"
+  },
+  "footer": {
+    "description": "Authentic traditional products, handcrafted in Zakynthos since 1998.",
+    "explore": "Explore",
+    "home": "Home",
+    "story": "Our Story",
+    "products": "Products",
+    "followUs": "Follow Us",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "copyright": "All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service"
+  },
+  "hero": {
+    "imageAlt": "Interior of the Olive Yard by Marinos store in Exo Chora",
+    "location": "Exo Chora, Zakynthos • Est. 1998",
+    "headlineFirst": "Taste the Authentic",
+    "headlineSecond": "Zakynthian Heritage",
+    "intro": "Welcome to Olive Yard by Marinos. Explore a curated collection of hand-harvested olive oil, local honey, and artisanal olive wood creations born from decades of family tradition.",
+    "exploreProducts": "Explore Our Products",
+    "findShop": "Find Our Shop"
+  },
+  "story": {
+    "established": "Established",
+    "eyebrow": "A Family Tradition",
+    "headlineFirst": "Rooted in the Heart",
+    "headlineSecond": "of Exo Chora",
+    "paragraphOne": "For over two decades, the Olive Yard has been more than just a shop; it is a reflection of our family's deep connection to the Zakynthian land. We believe in preserving the authentic flavors and crafts of our island.",
+    "paragraphTwo": "From cultivating our own olive groves to harvest our golden honey, most of our offerings are carefully produced by our family. We also proudly support local artisans, bringing you the finest handmade olive wood creations, traditional ceramics, and local wines.",
+    "visitStore": "Visit Our Store"
+  },
+  "products": {
+    "headline": "Flavors of Zakynthos",
+    "intro": "Discover our carefully curated selection of local products, crafted with love and respect for our island's traditions.",
+    "oliveOil": "Extra Virgin Olive Oil",
+    "honey": "Local Zakynthian Honey",
+    "oliveWood": "Handcrafted Olive Wood",
+    "ceramics": "Traditional Ceramics",
+    "explore": "Explore"
+  },
+  "instagram": {
+    "eyebrow": "Moments from our yard",
+    "headline": "Follow Our Journey",
+    "profileLabel": "Visit Olive Yard by Marinos on Instagram",
+    "viewOnInstagram": "View on Instagram",
+    "postCliffs": "Zakynthos cliffs",
+    "postHarvest": "Olive harvest",
+    "postOliveOil": "Pouring olive oil",
+    "postHoney": "Honeycomb"
+  },
+  "newsletter": {
+    "headline": "Bring Zakynthos to Your Inbox",
+    "intro": "Subscribe to receive stories from our olive groves, traditional recipes, and exclusive updates on our upcoming online store.",
+    "emailLabel": "Your email address",
+    "subscribe": "Subscribe",
+    "privacy": "We respect your privacy. Unsubscribe at any time."
+  },
+  "contact": {
+    "headline": "Visit Our Shop",
+    "intro": "Experience the Zakynthian hospitality in person. We are located in the traditional village of Exo Chora.",
+    "location": "Location",
+    "address": "Exo Chora 290 91",
+    "country": "Zakynthos, Greece",
+    "contact": "Contact",
+    "openingHours": "Opening Hours",
+    "season": "Summer Season",
+    "currentHours": "Check our Google Maps listing for current hours.",
+    "directions": "Get Directions",
+    "mapTitle": "Map showing the location of Olive Yard by Marinos in Exo Chora"
+  }
+}

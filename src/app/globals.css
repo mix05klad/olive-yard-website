@@ -10,8 +10,8 @@
   --color-ivory: #F9F6F0;
 
   /* Οι Γραμματοσειρές μας */
-  --font-sans: var(--font-lato), sans-serif;
-  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-lato), var(--font-noto-sans), sans-serif;
+  --font-serif: var(--font-playfair), var(--font-noto-serif), serif;
 }
 
 /* Βασικές Ρυθμίσεις σελίδας */
