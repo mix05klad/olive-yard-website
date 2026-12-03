@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { localizedHref, type Locale } from "@/i18n/routing";
@@ -13,9 +14,12 @@ export default async function OurStory({ locale }: { locale: Locale }) {
           
           {/* Αριστερή Πλευρά: Φωτογραφικό Κολάζ */}
           <div className="relative h-[500px] sm:h-[600px] w-full rounded-2xl overflow-hidden shadow-lg">
-            <div 
-              className="absolute inset-0 bg-cover bg-center hover:scale-105 transition-transform duration-1000"
-              style={{ backgroundImage: `url('https://images.unsplash.com/photo-1595854619726-2cb63428fb17?q=80&w=1000')` }}
+            <Image
+              src="/shop-door.JPG"
+              alt={t("storeImageAlt")}
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-center transition-transform duration-1000 hover:scale-105"
             />
             {/* Διακοσμητικό Badge */}
             <div className="absolute top-6 left-6 bg-ivory/90 backdrop-blur-sm p-4 rounded-lg shadow-md border border-olive-100 text-center">

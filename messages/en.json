@@ -39,6 +39,7 @@
   },
   "story": {
     "established": "Established",
+    "storeImageAlt": "Entrance to Olive Yard by Marinos beneath olive and grapevine branches",
     "eyebrow": "A Family Tradition",
     "headlineFirst": "Rooted in the Heart",
     "headlineSecond": "of Exo Chora",
@@ -60,6 +61,7 @@
     "headline": "Follow Our Journey",
     "profileLabel": "Visit Olive Yard by Marinos on Instagram",
     "viewOnInstagram": "View on Instagram",
+    "postEmbedTitle": "Instagram post {number}",
     "postCliffs": "Zakynthos cliffs",
     "postHarvest": "Olive harvest",
     "postOliveOil": "Pouring olive oil",

@@ -39,6 +39,7 @@
   },
   "story": {
     "established": "Ίδρυση",
+    "storeImageAlt": "Η είσοδος του Olive Yard by Marinos κάτω από κλαδιά ελιάς και αμπελιού",
     "eyebrow": "Μια οικογενειακή παράδοση",
     "headlineFirst": "Με ρίζες στην καρδιά",
     "headlineSecond": "της Έξω Χώρας",
@@ -60,6 +61,7 @@
     "headline": "Ακολουθήστε τη διαδρομή μας",
     "profileLabel": "Δείτε το Olive Yard by Marinos στο Instagram",
     "viewOnInstagram": "Προβολή στο Instagram",
+    "postEmbedTitle": "Ανάρτηση Instagram {number}",
     "postCliffs": "Οι ακτές της Ζακύνθου",
     "postHarvest": "Συγκομιδή ελιάς",
     "postOliveOil": "Ροή ελαιολάδου",

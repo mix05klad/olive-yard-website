@@ -3,10 +3,10 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 
 const instaPosts = [
-  { id: 1, image: "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?q=80&w=600", altKey: "postCliffs" },
-  { id: 2, image: "https://images.unsplash.com/photo-1471193945509-9ad0617afabf?q=80&w=600", altKey: "postHarvest" },
-  { id: 3, image: "https://images.unsplash.com/photo-1563865436874-9aef32095ffd?q=80&w=600", altKey: "postOliveOil" },
-  { id: 4, image: "https://images.unsplash.com/photo-1587049352847-81a56d773c1c?q=80&w=600", altKey: "postHoney" },
+  { number: 1, shortcode: "Da7bTWUjRPe" },
+  { number: 2, shortcode: "DcJgZZ_FDMp" },
+  { number: 3, shortcode: "DbqDMUVnaGT" },
+  { number: 4, shortcode: "DbIe5DnFPcZ" },
 ] as const;
 
 export default async function InstagramFeed({ locale }: { locale: Locale }) {
@@ -36,26 +36,18 @@ export default async function InstagramFeed({ locale }: { locale: Locale }) {
         {/* Image Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {instaPosts.map((post) => (
-            <a
-              key={post.id}
-              href="https://www.instagram.com/olive_yard_by_marinos_1998/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group relative aspect-square rounded-xl overflow-hidden block shadow-sm"
+            <div
+              key={post.shortcode}
+              className="relative aspect-square rounded-xl overflow-hidden shadow-sm"
             >
-              <div
-                className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
-                role="img"
-                aria-label={t(post.altKey)}
-                style={{ backgroundImage: `url(${post.image})` }}
+              <iframe
+                src={`https://www.instagram.com/p/${post.shortcode}/embed/`}
+                title={t("postEmbedTitle", { number: post.number })}
+                loading="lazy"
+                allowFullScreen
+                className="absolute inset-0 h-full w-full border-0"
               />
-              {/* Hover Overlay */}
-              <div className="absolute inset-0 bg-olive-700/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                <span className="text-ivory font-sans text-xs uppercase tracking-widest bg-earth-900/60 px-4 py-2 rounded-full backdrop-blur-sm">
-                  {t("viewOnInstagram")}
-                </span>
-              </div>
-            </a>
+            </div>
           ))}
         </div>
 
