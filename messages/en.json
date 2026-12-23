@@ -56,6 +56,19 @@
     "ceramics": "Traditional Ceramics",
     "explore": "Explore"
   },
+  "gallery": {
+  "headline": "Life at Olive Yard",
+  "intro": "Discover the little details, traditional crafts and everyday moments that make Olive Yard special.",
+  "instagramLink": "Follow us on Instagram",
+  "openPhoto": "View photo",
+  "closePhoto": "Close",
+  "photoViewer": "Photo viewer",
+  "shopEntrance": "Entrance to Olive Yard",
+  "shopView": "View of the shop",
+  "oliveWood": "Handcrafted olive wood items",
+  "ceramics": "Traditional ceramic items",
+  "oliveOil": "Extra virgin olive oil"
+},
   "instagram": {
     "eyebrow": "Moments from our yard",
     "headline": "Follow Our Journey",
